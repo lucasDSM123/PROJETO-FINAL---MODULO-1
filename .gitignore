@@ -1,0 +1,22 @@
+# Credenciais (nunca versionar)
+.env
+
+# Dados brutos baixados / extraídos (grandes, reproduzíveis pelo pipeline)
+*.zip
+*.csv
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operacional / editor
+.DS_Store
+.vscode/
